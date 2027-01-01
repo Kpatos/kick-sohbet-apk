@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kick Sohbet</title><link rel="stylesheet" href="chat.css"></head>
+<body>
+<div id="app">
+  <header>
+    <form id="baglan"><span>#</span><input id="kanal" placeholder="kanal adı" autocomplete="off"><button>Bağlan</button></form>
+    <button id="giris" type="button" hidden>Giriş</button><button id="ustte" type="button">Üstte tut</button>
+  </header>
+  <div class="bilgi"><b id="baslik">Sohbet</b><span id="modlar"></span>
+    <button id="araBtn" type="button">Ara</button></div>
+  <input id="ara" placeholder="Mesaj veya kullanıcı ara…" hidden>
+  <form id="elle" hidden>
+    <small>Kanal bilgisi otomatik alınamadı. <a id="apiLink" target="_blank">Bu sayfayı aç</a>, en baştaki "id" ile "chatroom":{"id" değerini yaz.</small>
+    <input id="kanalId" placeholder="kanal id" inputmode="numeric"><input id="odaId" placeholder="chatroom id" inputmode="numeric"><button>Dene</button>
+  </form>
+  <main>
+    <div id="liste"></div>
+    <button id="asagi" type="button" hidden>↓ Yeni mesajlar</button>
+  </main>
+  <div id="menu" hidden></div>
+  <div id="yanitBar" hidden><span id="yanitKime"></span><button id="yanitIptal" type="button">✕</button></div>
+  <form id="yaz"><input id="metin" placeholder="Mesaj gönder" maxlength="500" autocomplete="off" disabled><button id="gonderBtn" disabled>Sohbet</button></form>
+  <footer id="durum">Kanal adını yazıp Bağlan'a bas.</footer>
+</div>
+<script src="chat.js"></script>
+</body>
+</html>
